@@ -52,51 +52,51 @@
 > * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1199325607122374&sa=D&sntz=1&usg=AFQjCNGdfbnH2H3OQMVEzd8Bf6SEuyn_cg) | VIDEO | [DOC](https://es.reactjs.org/docs/faq-ajax.html) | REPOSITORY | MARKETPLACE
 ***
  >###  15. Communication Between Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F486654951975261&sa=D&sntz=1&usg=AFQjCNGR3ijJWqMzmgrvZGcZdxkVTiRSqA) | [VIDEO](https://www.youtube.com/watch?v=2teBTI0_eRw) | [DOC](https://stackoverflow.com/questions/21285923/reactjs-two-components-communicating#:~:text=As%20stated%20in%20the%20React,when%20you%20receive%20an%20event.) | REPOSITORY | MARKETPLACE
 ***
  >###  16. Stateless Functional Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1492124944279315&sa=D&sntz=1&usg=AFQjCNF5dwTQ7x7BPhYxAdUNVDR-llXINw) | [VIDEO](https://www.youtube.com/watch?v=Lx0AE-mhNlg | [DOC](https://es.reactjs.org/docs/components-and-props.html) | REPOSITORY | MARKETPLACE
 ***
  >###  17. Performance
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2466487066931072&sa=D&sntz=1&usg=AFQjCNENNdAb5WnmYlggckt-_4Gz-encMw) | [VIDEO](https://www.youtube.com/results?search_query=PERFORMANCE+%2B+React.JS) | [DOC](https://github.com/Asabeneh/React-For-Everyone) | [REPOSITORY](https://github.com/Asabeneh/React-For-Everyone) | MARKETPLACE
 ***
  >###  18. Introduction to Server-Side Rendering
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F460732281297074&sa=D&sntz=1&usg=AFQjCNF7Y3p_ANZeHgJmNzlfUfPMkMl1bw) | [VIDEO](https://www.youtube.com/watch?v=NwyQONeqRXA) | [DOC](https://www.freecodecamp.org/news/server-side-rendering-your-react-app-in-three-simple-steps-7a82b95db82e/) | REPOSITORY | MARKETPLACE
 ***
  >###  19. Setting Up React Environment
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2640619882725860&sa=D&sntz=1&usg=AFQjCNFLWFXTV1SJuGJWzPAGkAKZ5DW1dA) | [VIDEO](https://www.youtube.com/results?search_query=Setting+Up+React+Environment+%2B+React.js) | [DOC](https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm) | REPOSITORY | MARKETPLACE
 ***
  >###  20. Using React with Flow
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F582174955928043&sa=D&sntz=1&usg=AFQjCNHFRRia5yy_MV3KQd1GgZXF4JOlkA) | [VIDEO](https://www.youtube.com/results?search_query=flow+%2B+React.js) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | REPOSITORY | MARKETPLACE
 ***
  >###  21. JSX
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2162332274074036&sa=D&sntz=1&usg=AFQjCNE0JpLsznl6vx8egBH-jHjIlEOozw) | [VIDEO](https://www.youtube.com/results?search_query=Installing+Powerful+Tools+for+Your+Project+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2590014461081732&sa=D&sntz=1&usg=AFQjCNGCSnZ2X5wBRSeMInlou_enzCS5Fg) | [VIDEO](https://www.youtube.com/results?search_query=JSX+%2B+React.JS) | [DOC](https://reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/Asabeneh/React-For-Everyone) | MARKETPLACE
 
 ***
 
  >###  22. React Forms
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1192315014491585&sa=D&sntz=1&usg=AFQjCNFJ-0mpYZn8txdXzsWMzfamJ7Mepg) | [VIDEO](https://www.youtube.com/results?search_query=Create+Your+First+React+Element+%2B+react) | [DOC](https://es.reactjs.org/docs/dom-elements.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F618402785635235&sa=D&sntz=1&usg=AFQjCNEjkfIhnbVQGYJ4OnHBkirp4-l-kQ) | [VIDEO](https://www.youtube.com/watch?v=7Vo_VCcWupQ) | [DOC](https://es.reactjs.org/docs/forms.html) | REPOSITORY | MARKETPLACE
 ***
  >###  23. User interface solutions
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F666368860434067&sa=D&sntz=1&usg=AFQjCNHd0mRtkdoX-7NagX1EJp6LBNDe6g) | [VIDEO](https://es.reactjs.org/docs/components-and-props.html) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F618402785635235&sa=D&sntz=1&usg=AFQjCNEjkfIhnbVQGYJ4OnHBkirp4-l-kQ) | [VIDEO](https://www.youtube.com/watch?v=IrB0RXoZJAc) | [DOC](https://riptutorial.com/reactjs/topic/8112/user-interface-solutions) | REPOSITORY | MARKETPLACE
 ***
  >###  24. Using ReactJS in Flux way
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F500900703966474&sa=D&sntz=1&usg=AFQjCNGTUYNMpwr55KHOmpDR5ahMZWlzRA) | [VIDEO](https://www.youtube.com/results?search_query=+React+Component+reactive+%2B+react) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2642086632480607&sa=D&sntz=1&usg=AFQjCNHFuoi0niRjJ8l82bLHlrAT5aAKSw) | [VIDEO](https://www.youtube.com/watch?v=PvjNglsyOHs) | [DOC](https://reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/Asabeneh/React-For-Everyone) | MARKETPLACE
 ***
  >###  25. React, Webpack & TypeScript installation
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2522290771338103&sa=D&sntz=1&usg=AFQjCNHYMc3mHEIG0bjdhjml5FAMiilhFA) | [VIDEO](https://www.youtube.com/watch?v=Elpu7CIuqjY&list=PLC3y8-rFHvwiWPS2RO3BKotLRfgg_8WEo) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | REPOSITORY | MARKETPLACE
 ***
  >###  26. How and why to use keys in React
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1397416397099403&sa=D&sntz=1&usg=AFQjCNFTZcH2P1uCPQZePEgRV6-0s9R-CQ) | [VIDEO](https://www.youtube.com/watch?v=c0OwxIdP5CM) | [DOC](https://es.reactjs.org/docs/lists-and-keys.html) | REPOSITORY | MARKETPLACE
 ***
  >###  27. Keys in react
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F3194095010664501&sa=D&sntz=1&usg=AFQjCNFSaYWnh82e8iKvaH7s3hNpmHgHAw) | [VIDEO](https://www.youtube.com/results?search_query=keys+%2B+React.js) | [DOC](https://es.reactjs.org/docs/lists-and-keys.html) | REPOSITORY | MARKETPLACE
 ***
  >###  28. Higher Order Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F290382521867554&sa=D&sntz=1&usg=AFQjCNEiD64uAKMwE_wMnfH1FRaMjXw2mQ) | [VIDEO](https://www.youtube.com/watch?v=B6aNv8nkUSw) | [DOC](https://es.reactjs.org/docs/higher-order-components.html) | REPOSITORY | MARKETPLACE
 ***
  >###  29. React with Redux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | REPOSITORY | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1038565279829176&sa=D&sntz=1&usg=AFQjCNHE_OJIXrQxUeC0STjqLdUwDoGPKg) | [VIDEO](https://www.youtube.com/results?search_query=redux+%2B+React.js) | [DOC](https://react-redux.js.org/introduction/getting-started) | REPOSITORY | MARKETPLACE
 ***
 
 
