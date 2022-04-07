@@ -1,40 +1,46 @@
 ## [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1Nbzja7zC8V90erXDl67irWyKUDWghHlloZbpahtUFJo/edit#gid=489800605)
 
-![](https://images-eu.ssl-images-amazon.com/images/I/41DkPyTpITL._SR600%2C315_PIWhiteStrip%2CBottomLeft%2C0%2C35_PIStarRatingFOUR%2CBottomLeft%2C360%2C-6_SR600%2C315_ZA39%2C445%2C290%2C400%2C400%2CAmazonEmberBold%2C12%2C4%2C0%2C0%2C5_SCLZZZZZZZ_FMpng_BG255%2C255%2C255.jpg)
+![](https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1485553033i/34027995._UY630_SR1200,630_.jpg)
 
 
-[EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F454483518576560&sa=D&sntz=1&usg=AFQjCNFkxTsCzHtFrEmB40rTlO6jQwTOyw)     [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F464414187599888&sa=D&sntz=1&usg=AFQjCNEGLsGioU1qPMSutjAg6OG0OpFdEA)      [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1767656766701626&sa=D&sntz=1&usg=AFQjCNGdKpnf2yyociMi0hTAyOFtKOSXMA)
+[EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F460910774837199&sa=D&sntz=1&usg=AFQjCNEras0EQToqWYqZOtbDEOEz61YgRA)     [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2973429009335597&sa=D&sntz=1&usg=AOvVaw3_JwvpfDonlkFIlxQTt-5X)      
 
- >###  1. Installing Powerful Tools for Your Project
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2162332274074036&sa=D&sntz=1&usg=AFQjCNE0JpLsznl6vx8egBH-jHjIlEOozw) | [VIDEO](https://www.youtube.com/results?search_query=Installing+Powerful+Tools+for+Your+Project+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  1. Everything You Should Know About React
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2473060802909924&sa=D&sntz=1&usg=AFQjCNF15NISrrN2b7X4XFBb_eaBxTlibg) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 
 ***
 
- >###  2. Create Your First React Element
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1192315014491585&sa=D&sntz=1&usg=AFQjCNFJ-0mpYZn8txdXzsWMzfamJ7Mepg) | [VIDEO](https://www.youtube.com/results?search_query=Create+Your+First+React+Element+%2B+react) | [DOC](https://es.reactjs.org/docs/dom-elements.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  2. Clean Up Your Code
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F437244997185568&sa=D&sntz=1&usg=AFQjCNHHKpRrNdT7xIzC3gxZuahjFk0dTg) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  3. Create Your First React Component
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F666368860434067&sa=D&sntz=1&usg=AFQjCNHd0mRtkdoX-7NagX1EJp6LBNDe6g) | [VIDEO](https://es.reactjs.org/docs/components-and-props.html) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  3. Create Truly Reusable Components
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1171253553060464&sa=D&sntz=1&usg=AFQjCNFp3egBllqKqk7Nuez8u3CIY1teig) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  4. Make Your React Components Reactive
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F500900703966474&sa=D&sntz=1&usg=AFQjCNGTUYNMpwr55KHOmpDR5ahMZWlzRA) | [VIDEO](https://www.youtube.com/results?search_query=+React+Component+reactive+%2B+react) | [DOC](https://es.reactjs.org/docs/components-and-props.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  4. Compose All the Things
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2533127010097742&sa=D&sntz=1&usg=AFQjCNGj-ZL_KfDYfVGNT6HzUCSnOV6VMw) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  5. Use Your React Components with Another Library
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F543782723136392&sa=D&sntz=1&usg=AFQjCNFOC4ypMqx0olYvj1E4a0ksUDAnGA) | [VIDEO](https://www.youtube.com/results?search_query=Components+with+Another+Library+%2B+react) | [DOC](https://reactjs.org/docs/integrating-with-other-libraries.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  5. Proper Data Fetching
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1034026790274767&sa=D&sntz=1&usg=AFQjCNHQWjt_Ppzotpup28ZHrsvYcBOsGw) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  6. Update Your React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F457236204975762&sa=D&sntz=1&usg=AFQjCNGoChMQl23hRQzEPeQKTL3I9SXb3g) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  6. Write Code for the Browser
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2532429270159965&sa=D&sntz=1&usg=AFQjCNHWyELsf2sr25pgmBnTnvuoaelRxQ) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html)| REPOSITORY | MARKETPLACE
 ***
- >###  7. Build Complex React Components
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2412496265679490&sa=D&sntz=1&usg=AFQjCNEIBoAXWlSM_O5T2Pnev358U4LXlA) | [VIDEO](https://www.youtube.com/results?search_query=Update+Your+React+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  7. Make Your Components Look Beautiful
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1250872011767204&sa=D&sntz=1&usg=AFQjCNHryCfQfIw1Gqt7dHCBkIBk4AiFtw) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  8. Test Your React Application with Jest
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://es.reactjs.org/docs/testing.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  8. Server-Side Rendering for Fun and Profit
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F739573933190396&sa=D&sntz=1&usg=AFQjCNH5R8-FfO9QqPk-yffqzzSs9mlXeA) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  9. Supercharge Your React Architecture with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2163007813994366&sa=D&sntz=1&usg=AFQjCNGU4HQoBWQoV2IyOQ_Jzsl8OOF1mw) | [VIDEO](https://www.youtube.com/results?search_query=Supercharge+Your+React+Architecture+with+Flux) | [DOC](https://es.reactjs.org/docs/react-component.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  9. Improve the Performance of Your Applications
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1545457865657927&sa=D&sntz=1&usg=AFQjCNG6wuzv_AKqIEfq97282Y69uWv2Vw) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
- >###  10. Prepare Your React Application for Painless Maintenance with Flux
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F1238041113047543&sa=D&sntz=1&usg=AFQjCNENQ-80-fGHArgwj0djEAUAycLbWA) | [VIDEO](https://www.youtube.com/results?search_query=Test+Your+React+Application+with+Jest+) | [DOC](https://reactjs.org/blog/2014/05/06/flux.html) | [REPOSITORY](https://github.com/reactjs/reactjs.org) | MARKETPLACE
+ >###  10. About Testing and Debugging
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F956552858076703&sa=D&sntz=1&usg=AFQjCNFnrLiBe-j1DC0tmjwcd8UvHpbY6g) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
 ***
+ >###  11. Anti-Patterns to Be Avoided
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F478140116394152&sa=D&sntz=1&usg=AFQjCNEEvBYGFy1uijAeRJ_ycYWHPE6fmw) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE ***
+ >###  12. Next Steps
+> * [PDF](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [VIDEO](https://www.youtube.com/watch?v=vIia9ymdg00&list=PLTgRMOcmRb3MYt6a21WaSJckm9x1ssLO3) | [DOC](https://reactjs.org/docs/design-principles.html) | REPOSITORY | MARKETPLACE
+***
+
 
