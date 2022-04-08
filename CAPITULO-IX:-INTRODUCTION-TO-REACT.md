@@ -14,7 +14,7 @@
 > * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F2634103123294637&sa=D&sntz=1&usg=AFQjCNFJGyOVTiTtFVa1yzVnAU4f3-yoDg) | [VIDEO](https://www.youtube.com/results?search_query=core++%2B+react.jst) | [DOC](https://reactjs.net/tutorials/aspnetcore.html) | REPOSITORY | MARKETPLACE
 ***
  >###  3. JSX Fundamentals
-> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F471269850189083&sa=D&sntz=1&usg=AFQjCNG46lKyDYkR308tIw0_yHUzukhMqA) | [VIDEO](https://www.youtube.com/results?search_query=JSX+%2B+React.JS) | [DOC](https://reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/Asabeneh/React-For-Everyone | MARKETPLACE
+> * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F471269850189083&sa=D&sntz=1&usg=AFQjCNG46lKyDYkR308tIw0_yHUzukhMqA) | [VIDEO](https://www.youtube.com/results?search_query=JSX+%2B+React.JS) | [DOC](https://reactjs.org/docs/getting-started.html) | [REPOSITORY](https://github.com/Asabeneh/React-For-Everyone) | MARKETPLACE
 ***
  >###  4. Building a React Web Application
 > * [PDF](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fdownload%2Fpreview%2F427276754848260&sa=D&sntz=1&usg=AFQjCNHjcTZ-DIpBrL0v8wWycmX-aJC8aQ) | [VIDEO](https://www.youtube.com/results?search_query=React+Web+Application++%2B+React.jst) | [DOC](https://es.reactjs.org/docs/create-a-new-react-app.html) | REPOSITORY | MARKETPLACE
